@@ -15,11 +15,11 @@ A 3D game built in Unity 2021 and exported as a Universal Windows Platform (UWP)
 
 - **Windows 10 or 11**
 - **Visual Studio** (any recent version) — download from https://visualstudio.microsoft.com/
+- **Unity 2021 editor** - https://unity.com/releases/editor/whats-new/2021.3.45f
 
 During installation, select the **Universal Windows Platform development** workload, and make sure **C++ Universal Windows Platform tools** is checked inside it (it's unchecked by default).
 
-> ⚠️ You do **not** need Unity. The repo already contains the fully generated C++ output — just open and compile in Visual Studio.
-
+As for Unity it's required to have a free account to compile it!
 ---
 
 ## Building & Running
@@ -57,7 +57,7 @@ During installation, select the **Universal Windows Platform development** workl
 
 ## Tech Stack
 
-- **Engine:** Unity 2021 (export only)
+- **Engine:** Unity 2021
 - **Platform:** Universal Windows Platform (UWP)
 - **Scripting backend:** IL2CPP (C# → C++)
 - **IDE:** Visual Studio

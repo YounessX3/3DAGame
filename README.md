@@ -15,7 +15,7 @@ A 3D game built in Unity 2021 and exported as a Universal Windows Platform (UWP)
 
 - **Windows 10 or 11**
 - **Visual Studio** (any recent version) — download from https://visualstudio.microsoft.com/
-- **Unity 2021 editor** - https://unity.com/releases/editor/whats-new/2021.3.45f
+- **Unity 2021 editor** - https://unity.com/releases/editor/whats-new/2021.3.45f2 
 
 During installation, select the **Universal Windows Platform development** workload, and make sure **C++ Universal Windows Platform tools** is checked inside it (it's unchecked by default).
 
